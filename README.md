@@ -1,0 +1,2 @@
+# SubDomainidentifier
+To find subdomains 
